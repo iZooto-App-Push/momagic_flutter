@@ -67,8 +67,8 @@ linux/flutter/ephemeral
 
 
 # Firebase
-google-services.json
-**/google-services.json
+!google-services.json
+!**/google-services.json
 
 # Exclude lock files (optional)
 
