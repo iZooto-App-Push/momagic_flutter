@@ -1,5 +1,18 @@
 .dart_tool/
 momagic_flutter.iml
-pubspec.lock`
-example/android/app/google-services.json
+pubspec.lock
 
+# Swift Package Manager & Xcode user/build artifacts
+.build/
+.swiftpm/
+**/xcuserdata/
+example/.dart_tool/
+example/build/
+example/pubspec.lock
+example/android/app/google-services.json
+example/ios/.symlinks/
+example/ios/Pods/
+example/ios/Podfile.lock
+example/ios/Flutter/ephemeral/
+example/ios/Flutter/Generated.xcconfig
+example/ios/Flutter/flutter_export_environment.sh

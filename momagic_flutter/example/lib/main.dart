@@ -92,7 +92,7 @@ class _HomeState extends State<Home> {
   void initMethod() async {
     if (Platform.isIOS) {
       DATB.iOSInit(
-          appId: "6d6292461db5888f4c10172c0767541a40e2175c"); // for iOS
+          appId: "4b8747961f9974a41b212aafe105a06c8a072201"); // for iOS
 
       _handleNotification();
     } else {
