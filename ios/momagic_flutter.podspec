@@ -11,16 +11,15 @@ Pod::Spec.new do |s|
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'Momagic' => 'github@datability.co' }
   s.source           = { :path => '.' }
-  s.source_files = 'Classes/**/*'
-  s.public_header_files = 'Classes/**/*.h'
-  s.dependency 'Flutter'
-  s.platform = :ios, '12.0'
+  s.source_files     = 'momagic_flutter/Sources/momagic_flutter/**/*.{h,m,mm,swift}'
+  s.resource_bundles = {'momagic_flutter_privacy' => ['momagic_flutter/Sources/momagic_flutter/PrivacyInfo.xcprivacy']}
 
+  s.dependency 'Flutter'
   s.dependency 'MomagiciOSSDK'
 
-  s.ios.deployment_target = '12.0'
-  
-  s.static_framework = true
-  s.pod_target_xcconfig = { 'DEFINES_MODULE' => 'YES', 'EXCLUDED_ARCHS[sdk=iphonesimulator*]' => 'i386' }
-  s.swift_version = '5.0'
+  s.platform              = :ios, '15.0'
+  s.ios.deployment_target = '15.0'
+  s.static_framework      = true
+  s.pod_target_xcconfig   = { 'DEFINES_MODULE' => 'YES', 'EXCLUDED_ARCHS[sdk=iphonesimulator*]' => 'i386' }
+  s.swift_version         = '5.0'
 end
