@@ -11,6 +11,10 @@
 ios/Pods/
 ios/Podfile.lock
 
+# SPM
+.build/
+.swiftpm/
+
 # Dart/Flutter package files
 .packages
 .pub-cache/

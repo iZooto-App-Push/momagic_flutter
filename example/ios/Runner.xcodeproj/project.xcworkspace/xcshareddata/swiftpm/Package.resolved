@@ -1,0 +1,14 @@
+{
+  "pins" : [
+    {
+      "identity" : "momagic-xcframework",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/iZooto-App-Push/Momagic-XCFramework.git",
+      "state" : {
+        "revision" : "d20854641b49f5b4cc7e4f48eb7639547059f5ef",
+        "version" : "1.0.3"
+      }
+    }
+  ],
+  "version" : 2
+}

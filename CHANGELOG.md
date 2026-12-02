@@ -5,4 +5,4 @@
 ## 1.0.2 Added Latest SDK
 ## 1.0.3-dev Added Latest SDK
 ## 1.0.4 To enhance SDK security
-
+## 1.0.5 Added Swift Package Manager (SPM) support for iOS.
